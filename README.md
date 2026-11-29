@@ -36,9 +36,9 @@ Each model ranks labels for the detected icon crops.
 
 CLIP recall was measured on 1,386 held-out icons. See the classifier model cards for their evaluation details.
 
-![UI icon recognition performance across the three Dekho releases](https://huggingface.co/shikhar-cs-eng/dekho-ui-classify-small/resolve/v1.0.0/charts/dekho-ui-icon-recognition-v1.0.0.png)
+![UI icon recognition performance across the three Dekho releases](charts/dekho-ui-icon-recognition-v1.0.0.png)
 
-![Tensor size and CPU and NVIDIA L40S inference latency](https://huggingface.co/shikhar-cs-eng/dekho-ui-classify-small/resolve/v1.0.0/charts/dekho-ui-classify-deployment-modal-v1.0.0.png)
+![Tensor size and CPU and NVIDIA L40S inference latency](charts/dekho-ui-classify-deployment-modal-v1.0.0.png)
 
 <details>
 <summary>Dekho UI CLIP vs. base MobileCLIP2-S2</summary>
@@ -54,7 +54,7 @@ Both models ranked the same catalog on the same held-out icons.
 
 The baseline uses a frozen MobileNetV4 backbone with a trained icon head. The scores come from separate tests.
 
-![Dekho UI Classify Small and the frozen Small backbone](https://huggingface.co/shikhar-cs-eng/dekho-ui-classify-small/resolve/v1.0.0/charts/dekho-ui-classify-small-icon-classification-v1.0.0.png)
+![Dekho UI Classify Small and the frozen Small backbone](charts/dekho-ui-classify-small-icon-classification-v1.0.0.png)
 
 </details>
 
@@ -63,7 +63,7 @@ The baseline uses a frozen MobileNetV4 backbone with a trained icon head. The sc
 
 The baseline uses a frozen MobileNetV4 backbone with a trained icon head. The scores come from separate tests.
 
-![Dekho UI Classify Medium and the frozen Medium backbone](https://huggingface.co/shikhar-cs-eng/dekho-ui-classify-medium/resolve/v1.0.0/charts/dekho-ui-classify-medium-icon-classification-v1.0.0.png)
+![Dekho UI Classify Medium and the frozen Medium backbone](charts/dekho-ui-classify-medium-icon-classification-v1.0.0.png)
 
 </details>
 
