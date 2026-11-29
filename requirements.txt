@@ -1,0 +1,8 @@
+torch
+torchvision
+numpy
+Pillow
+safetensors
+huggingface_hub
+open-clip-torch==3.3.0
+timm==1.0.31
