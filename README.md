@@ -1,4 +1,8 @@
-# Dekho UI Models
+<p align="center">
+  <img src="assets/logo.png" alt="Dekho UI logo" width="120">
+</p>
+
+<h1 align="center">Dekho UI Models</h1>
 
 **Family of small models for local screen understanding. Agentic vision that runs on your device.**
 
