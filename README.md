@@ -6,6 +6,8 @@ Dekho UI labels cropped icons. Pair it with a UI detector and OCR to give an age
 
 Agents can use this compact map in place of a screenshot. This can reduce token use, cut API costs, and speed up screen understanding.
 
+**Models on Hugging Face:** [Dekho UI CLIP](https://huggingface.co/shikhar-cs-eng/dekho-ui-clip) · [Dekho UI Classify Small](https://huggingface.co/shikhar-cs-eng/dekho-ui-classify-small) · [Dekho UI Classify Medium](https://huggingface.co/shikhar-cs-eng/dekho-ui-classify-medium)
+
 ## Screenshot examples
 
 Each model ranks labels for the detected icon crops.
